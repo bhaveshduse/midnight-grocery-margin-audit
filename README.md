@@ -37,4 +37,4 @@
 
 * Repo: [midnight-grocery-margin-audit](https://github.com/bhaveshduse/midnight-grocery-margin-audit)
 * Live dashboard: [night-owl-audit.streamlit.app](https://night-owl-audit.streamlit.app/)
-* Report: [cfo_memo.md](https://docs.google.com/document/d/16mybad9jyw6LKoQ0uv5zo6rJI2hHldO3l5W21KvN0IQ/edit?usp=sharing)
+* Report: [cfo_memo.docx](https://docs.google.com/document/d/16mybad9jyw6LKoQ0uv5zo6rJI2hHldO3l5W21KvN0IQ/edit?usp=sharing)
