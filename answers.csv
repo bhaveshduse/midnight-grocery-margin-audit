@@ -1,0 +1,13 @@
+n,question,answer,query
+1,Delivered orders after cleaning (all 16 weeks),"316,981",COUNT(*) WHERE status='DELIVERED' after removing test rows and duplicate order_ids
+2,Net GMV by city since launch (ranked),Bengaluru INR 3.21 Cr; Mumbai INR 2.92 Cr; Gurugram INR 1.70 Cr; Hyderabad INR 1.68 Cr,"SUM(gmv) delivered since launch - SUM(|refund gmv|) by original order city, ORDER BY net DESC"
+3,Night share of orders since launch,16.89%,COUNT(night)/COUNT(*) delivered since launch; night = hour 0-3 IST
+4,Average order value night vs day since launch,Night INR 475.08; Day INR 575.30,"AVG(gmv) GROUP BY band, delivered since launch"
+5,On-time % night vs day since launch,Night 80.31%; Day 66.58%,"AVG(delivered_minutes <= promised_minutes) GROUP BY band, delivered since launch"
+6,Contribution margin per order night vs day since launch,Night INR -21.52; Day INR 97.17,"SUM(net_rev - rider - pkg - store_cost) / COUNT(*) GROUP BY band; store_cost = 2300 per night-enabled store per night, spread over that store-night's delivered orders"
+7,City with most negative CM per night order,"Hyderabad (INR -52.14 per order; Gurugram -50.65, Mumbai -9.41, Bengaluru -1.77)","SUM(cm)/COUNT(*) WHERE band='Night' GROUP BY city, ORDER BY cm_per_order ASC"
+8,"Night repeat rate (customers with >=1 night order, share with >=2)","85.72% (7,687 of 8,968)",customers with COUNT(night delivered since launch) >= 1; share with count >= 2
+9,Refund rate night vs day since launch (refund GMV / GMV),Night 2.72%; Day 1.81%,"SUM(|refund gmv|) / SUM(gmv) GROUP BY original order band, since launch"
+10,Duplicate order rows removed,"3,685",COUNT(*) - COUNT(DISTINCT order_id) after removing test rows
+11,Raw rows with UTC timestamps,"102,224 of 340,249",COUNT(*) WHERE created_at LIKE '%Z'
+12,"Night orders per assigned user: free delivery vs control, lift",Free 0.7467; Control 0.6501; Lift +14.85% (95% CI +10.3% to +19.4%; p=1.7e-10),delivered night orders since launch per assigned user per group; lift = (free - control) / control; Welch t-test

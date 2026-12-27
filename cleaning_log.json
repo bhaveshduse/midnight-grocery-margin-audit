@@ -1,0 +1,19 @@
+{
+  "raw_rows": 340249,
+  "utc_rows": 102224,
+  "city_spelling_rows_fixed": 102359,
+  "utc_rows_band_flipped": 17710,
+  "test_rows_removed": 917,
+  "duplicate_rows_removed": 3685,
+  "clean_rows": 335647,
+  "refund_rows_since_launch": 5677,
+  "night_stores": 16,
+  "night_store_nights": 896,
+  "night_store_cost_per_store_night": 2300.0,
+  "gross_margin_on_goods": 0.22,
+  "packaging_cost_per_order": 7.0,
+  "store_night_cost_total": 2060800.0,
+  "store_night_cost_allocated": 2060800.0,
+  "night_orders_at_non_night_stores": 0,
+  "delivered_without_assignment": 0
+}

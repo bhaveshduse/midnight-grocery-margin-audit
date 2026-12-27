@@ -1,0 +1,6 @@
+metric,control,free_delivery,diff,ci_low,ci_high
+Conversion (share with >=1 night order),0.2118,0.2153,0.0035,-0.0043,0.0114
+Frequency (orders per converting user),3.07,3.469,0.398,0.329,0.467
+"Night AOV (GMV per order, INR)",474.54,475.54,0.99,-4.19,6.18
+Night CM per assigned user (INR),-5.41,-24.58,-19.17,-20.5,-17.84
+"Night variable CM per assigned user (INR, excl. fixed store cost)",40.3,27.82,-12.48,-14.16,-10.8
