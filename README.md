@@ -34,6 +34,6 @@
 
 ## Submission links (fill in)
 
-- Repo: `https://github.com/…`
-- Live dashboard: `https://…`
-- Report: `https://…`
+- Repo: `https://github.com/bhaveshduse/midnight-grocery-margin-audit`
+- Live dashboard: `https://night-owl-audit.streamlit.app/`
+- Report: `https://github.com/bhaveshduse/midnight-grocery-margin-audit/blob/main/cfo_memo.md`
