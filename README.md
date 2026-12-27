@@ -2,20 +2,21 @@
 
 ## Files
 
-| File | Purpose |
-|---|---|
-| `build_data.py` | Cleans the raw data and writes every output table. Run: `python build_data.py --data data --out .` |
-| `analysis.ipynb` | Runs the pipeline step by step with reasoning. Run top to bottom after placing raw files in `data/`. |
-| `app.py` | Streamlit dashboard (M5). Run: `python -m streamlit run app.py` |
-| `dashboard_summary.csv` | City × hour band × week × group table (incl. refund-adjusted CM columns) used by the dashboard |
-| `experiment_weekly.csv` | Weekly and overall night-order lift with 95% CIs and p-values (M4) |
-| `experiment_summary.csv` | Conversion, frequency, AOV and margin per user, with CIs (M4) |
-| `customer_night.csv` | Per-customer city, night orders and margin (repeat rate & experiment denominator) |
-| `answers.csv` | The 12 answers with the query used for each (M3) |
-| `cleaning_log.json` | Row counts at each cleaning step (M1) and cost-sheet parameters |
-| `cfo_memo.md` | One-page decision memo (M6) |
-| `AI_judgment.md` | AI use, verification checks and concrete errors caught (M7) |
-| `data/` | Raw input files (excluded from git via `.gitignore`) |
+
+| File                     | Purpose                                                                                              |
+| -------------------------- | ------------------------------------------------------------------------------------------------------ |
+| `build_data.py`          | Cleans the raw data and writes every output table. Run: `python build_data.py --data data --out .`   |
+| `analysis.ipynb`         | Runs the pipeline step by step with reasoning. Run top to bottom after placing raw files in `data/`. |
+| `app.py`                 | Streamlit dashboard (M5). Run: `python -m streamlit run app.py`                                      |
+| `dashboard_summary.csv`  | City × hour band × week × group table (incl. refund-adjusted CM columns) used by the dashboard    |
+| `experiment_weekly.csv`  | Weekly and overall night-order lift with 95% CIs and p-values (M4)                                   |
+| `experiment_summary.csv` | Conversion, frequency, AOV and margin per user, with CIs (M4)                                        |
+| `customer_night.csv`     | Per-customer city, night orders and margin (repeat rate & experiment denominator)                    |
+| `answers.csv`            | The 12 answers with the query used for each (M3)                                                     |
+| `cleaning_log.json`      | Row counts at each cleaning step (M1) and cost-sheet parameters                                      |
+| `cfo_memo.md`            | One-page decision memo (M6)                                                                          |
+| `AI_judgment.md`         | AI use, verification checks and concrete errors caught (M7)                                          |
+| `data/`                  | Raw input files (excluded from git via `.gitignore`)                                                 |
 
 ## Key definitions
 
@@ -32,8 +33,8 @@
 - **Uniform city costs:** Packaging (**₹7/order**) and hourly rider payouts (avg **₹34.81 Day**, **₹58.00 Night**) use the same rate card across all 4 cities in the cost sheet.
 - **Short window:** The experiment covers 8 weeks only.
 
-## Submission links (fill in)
+## Submission links
 
-- Repo: `https://github.com/…`
-- Live dashboard: `https://…`
-- Report: `https://…`
+* Repo: [midnight-grocery-margin-audit](https://github.com/bhaveshduse/midnight-grocery-margin-audit)
+* Live dashboard: [night-owl-audit.streamlit.app](https://night-owl-audit.streamlit.app/)
+* Report: [cfo_memo.md](https://github.com/bhaveshduse/midnight-grocery-margin-audit/blob/main/cfo_memo.md)
